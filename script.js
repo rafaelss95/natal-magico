@@ -15,13 +15,17 @@ const readStoredTheme = () => {
 
 const systemTheme = () => (window.matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro");
 
+const themeActionLabel = (theme) => (theme === "escuro" ? "Modo claro" : "Modo escuro");
+
 const applyTheme = (theme) => {
   themeRoot.setAttribute("data-tema", theme);
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", theme === "escuro" ? "#0c1c16" : "#14392b");
-  const on = theme === "escuro";
+  const label = themeActionLabel(theme);
   document.querySelectorAll(".theme-switch").forEach((button) => {
-    button.setAttribute("aria-checked", String(on));
+    button.setAttribute("aria-label", label);
+    const text = button.querySelector(".theme-switch-label");
+    if (text) text.textContent = label;
   });
 };
 

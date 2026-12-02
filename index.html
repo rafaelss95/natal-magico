@@ -110,7 +110,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
         <a href="#livro">O livro</a><a href="#para-quem">Para quem é</a><a href="#aventuras">As aventuras</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a><span class="nav-status"><i></i> Em preparação</span>
       </nav>
-      <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Modo escuro">
+      <button class="theme-switch" type="button" aria-label="Modo escuro">
         <span class="theme-switch-track" aria-hidden="true">
           <svg class="theme-switch-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M12 2.1 14.1 8.4 20.8 9.2 15.6 13.4 17.4 20.2 12 16.5 6.8 20 8.6 13.2 3.2 9.3 9.7 8.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -386,9 +386,11 @@
   </footer>
   <script>
     (function () {
-      var on = document.documentElement.getAttribute("data-tema") === "escuro";
+      var label = document.documentElement.getAttribute("data-tema") === "escuro" ? "Modo claro" : "Modo escuro";
       document.querySelectorAll(".theme-switch").forEach(function (button) {
-        button.setAttribute("aria-checked", on ? "true" : "false");
+        button.setAttribute("aria-label", label);
+        var text = button.querySelector(".theme-switch-label");
+        if (text) text.textContent = label;
       });
     })();
   </script>
