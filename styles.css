@@ -394,8 +394,15 @@ p { margin-top: 0; text-wrap: pretty; }
 .faq { padding-block: 0 112px; display: grid; grid-template-columns: .72fr 1.28fr; gap: 88px; }
 .faq-heading h2 { font-size: 44px; }
 .faq-heading > p:last-child { max-width: 340px; color: var(--muted); font-size: 14px; }
-.faq-list details { border-bottom: 1px solid var(--rule); }
+.faq-list details { border-bottom: 1px solid var(--rule); interpolate-size: allow-keywords; }
 .faq-list details:first-child { border-top: 1px solid var(--rule); }
+.faq-list details::details-content {
+  height: 0;
+  opacity: 0;
+  overflow: clip;
+  transition: height .32s var(--ease), opacity .18s ease, content-visibility .32s allow-discrete;
+}
+.faq-list details[open]::details-content { height: auto; opacity: 1; }
 .faq-list summary { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 700; }
 .faq-list summary::-webkit-details-marker { display: none; }
 .faq-list summary span { color: var(--berry); font-family: var(--display); font-size: 22px; transition: transform .35s var(--ease); }
@@ -465,7 +472,7 @@ p { margin-top: 0; text-wrap: pretty; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal, .wave.reveal { opacity: 1; transform: none; }
   .ink span { color: var(--ink); }
-  .theme-switch-star, .theme-switch-track { transition: none; }
+  .theme-switch-star, .theme-switch-track, .faq-list details::details-content { transition: none; }
 }
 
 /* ---------- responsive ---------- */
