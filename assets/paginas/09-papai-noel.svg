@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com o Papai Noel, de gorro, barba e cinto.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 6)">
+    <path d="M36 328h228"/>
+    <path d="M108 292c-16 8-18 28-2 34 14 4 28-6 26-20"/>
+    <path d="M168 292c16 8 18 28 2 34-14 4-28-6-26-20"/>
+    <path d="M92 156c-16 24-14 90 14 150h88c28-60 30-126 14-150-14 16-32 20-58 20s-44-4-58-20z"/>
+    <path d="M108 236h84"/>
+    <path d="M108 254h84"/>
+    <circle cx="150" cy="245" r="8"/>
+    <path d="M100 176c-26 14-34 40-22 56"/>
+    <circle cx="74" cy="236" r="13"/>
+    <path d="M200 176c26 14 34 40 22 56"/>
+    <circle cx="226" cy="236" r="13"/>
+    <path d="M116 132c-8 28 4 58 34 66 30-8 42-38 34-66-12 12-22 16-34 16s-22-4-34-16z"/>
+    <circle cx="150" cy="104" r="40"/>
+    <path d="M112 86h76"/>
+    <path d="M118 86c6-40 18-58 32-62 20 2 36 28 40 62"/>
+    <circle cx="196" cy="28" r="12"/>
+    <circle cx="134" cy="104" r="6"/>
+    <circle cx="166" cy="104" r="6"/>
+    <circle cx="134" cy="104" r="2" fill="#20362b" stroke="none"/>
+    <circle cx="166" cy="104" r="2" fill="#20362b" stroke="none"/>
+    <path d="M126 92c4-3 10-3 14 0"/>
+    <path d="M160 92c4-3 10-3 14 0"/>
+    <path d="M136 118c6 6 22 6 28 0"/>
+  </g>
+</svg>

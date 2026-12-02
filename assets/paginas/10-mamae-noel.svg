@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com a Mamãe Noel, de coque e laço, segurando um presente.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 6)">
+    <path d="M36 328h228"/>
+    <ellipse cx="118" cy="312" rx="20" ry="11"/>
+    <ellipse cx="182" cy="312" rx="20" ry="11"/>
+    <path d="M98 168c-12 22-8 88 12 140h80c20-52 24-118 12-140-12 14-28 18-52 18s-40-4-52-18z"/>
+    <path d="M124 214c0 46 52 46 52 0"/>
+    <path d="M104 186c-22 12-30 34-18 50"/>
+    <circle cx="82" cy="240" r="12"/>
+    <path d="M196 186c22 12 30 34 18 50"/>
+    <circle cx="218" cy="240" r="12"/>
+    <rect x="46" y="210" width="36" height="30" rx="3"/>
+    <path d="M64 210v30M46 225h36"/>
+    <path d="M52 210c6-10 24-10 30 0"/>
+    <circle cx="150" cy="108" r="38"/>
+    <circle cx="150" cy="64" r="14"/>
+    <path d="M118 100c2-36 18-52 32-52s30 16 32 52"/>
+    <path d="M132 70c-8-14-2-24 8-16"/>
+    <path d="M168 70c8-14 2-24-8-16"/>
+    <circle cx="150" cy="66" r="3"/>
+    <circle cx="136" cy="108" r="6"/>
+    <circle cx="164" cy="108" r="6"/>
+    <circle cx="136" cy="108" r="2" fill="#20362b" stroke="none"/>
+    <circle cx="164" cy="108" r="2" fill="#20362b" stroke="none"/>
+    <path d="M128 96c4-3 10-3 14 0"/>
+    <path d="M158 96c4-3 10-3 14 0"/>
+    <path d="M136 124c6 6 22 6 28 0"/>
+    <path d="M122 116c5 2 8 1 10 0"/>
+    <path d="M168 116c5 2 8 1 10 0"/>
+  </g>
+</svg>
