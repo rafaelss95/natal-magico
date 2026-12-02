@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14392b"/>
+  <circle cx="944" cy="196" r="115" fill="#f3cf78"/>
+  <path d="M624 500q135-96 274-32 145 68 302-14v176H624z" fill="#286347"/>
+  <path d="M851 506V282l-97 142h194l-97-142zm0-103-68 94h136z" fill="#0e2b21"/>
+  <path d="M158 156h80" stroke="#bd3342" stroke-width="6"/>
+  <text x="158" y="212" fill="#f3cf78" font-family="sans-serif" font-size="24" letter-spacing="6">LIVRO DIGITAL DE COLORIR</text>
+  <text x="150" y="330" fill="#fff7e8" font-family="sans-serif" font-size="88" font-weight="700">Natal Mágico</text>
+  <text x="158" y="397" fill="#e0eadf" font-family="sans-serif" font-size="30">Uma aventura de Natal em cada página.</text>
+  <text x="158" y="468" fill="#f3cf78" font-family="sans-serif" font-size="24">24 aventuras  ·  6 desenhos extras  ·  PDF A4</text>
+</svg>

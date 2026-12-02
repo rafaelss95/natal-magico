@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com uma casa de Natal na neve.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M64 164L150 100L236 164Z"/>
+    <path d="M64 164C80 154 96 154 112 164C128 174 144 174 160 164C176 154 192 154 208 164C220 172 230 172 236 164"/>
+    <path d="M82 164V270H218V164"/>
+    <rect x="130" y="208" width="40" height="62"/>
+    <circle cx="162" cy="240" r="3"/>
+    <rect x="96" y="186" width="30" height="30"/>
+    <path d="M111 186V216M96 201H126"/>
+    <rect x="174" y="186" width="30" height="30"/>
+    <path d="M189 186V216M174 201H204"/>
+    <path d="M186 116H210V150"/>
+    <path d="M198 116V96"/>
+    <path d="M198 90C190 82 202 76 198 66C214 72 210 84 198 90Z"/>
+    <path d="M198 62C190 54 202 48 198 38"/>
+    <path d="M40 270h220"/>
+    <path d="M34 292c14-12 34-12 48 0M210 292c14-12 34-12 48 0"/>
+    <path d="M253.8 244.8 249.6 250.8 253 255.7 247.4 254.6 243.5 259.9 243.5 253 236.6 251.4 242.7 248.8 242.9 242.7 247 247.3Z"/>
+    <path d="M48.6 202.9 52.9 207.3 59.2 204.8 55.2 210.7 60.5 216.1 53.4 214.3 50.1 219.3 49.1 213.5 42.7 211.8 49.3 209.4Z"/>
+  </g>
+</svg>

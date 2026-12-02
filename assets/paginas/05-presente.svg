@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com uma caixa de presente com laço.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="82" y="146" width="136" height="126"/>
+    <rect x="74" y="122" width="152" height="28"/>
+    <path d="M140 122V272M160 122V272"/>
+    <path d="M74 182H218"/>
+    <path d="M150 122C120 96 88 108 96 128C102 142 126 140 150 122Z"/>
+    <path d="M150 122C180 96 212 108 204 128C198 142 174 140 150 122Z"/>
+    <circle cx="150" cy="122" r="7"/>
+    <path d="M232.7 96.5 231.3 103.4 236 106.5 230.8 107.9 229.2 113.9 226.4 108 219.1 109.2 224.3 104.3 222.3 99 227.5 101.2Z"/>
+    <path d="M67.4 84.7 71.2 89.4 77.8 87.5 73.2 93 78.1 99 71.1 96.4 67.3 101 66.9 95.2 60.6 92.9 67.5 91.1Z"/>
+    <path d="M46 288h208"/>
+  </g>
+</svg>

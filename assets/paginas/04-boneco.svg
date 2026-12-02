@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com um boneco de neve de cartola e cachecol.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+    <circle cx="150" cy="96" r="38"/>
+    <circle cx="150" cy="182" r="50"/>
+    <circle cx="150" cy="262" r="44"/>
+    <path d="M114 66H186V78H114Z"/>
+    <path d="M124 66V40H176V66"/>
+    <circle cx="136" cy="92" r="4"/>
+    <circle cx="164" cy="92" r="4"/>
+    <path d="M150 104L170 114L150 120Z"/>
+    <path d="M138 128C144 133 156 133 162 128"/>
+    <path d="M112 138C130 148 170 148 188 138L184 156C170 164 130 164 116 156Z"/>
+    <path d="M180 154L192 190L174 196L166 160"/>
+    <path d="M104 172L68 148"/>
+    <path d="M196 172L232 148"/>
+    <path d="M68 148L56 132M68 148L54 158"/>
+    <path d="M232 148L244 132M232 148L246 158"/>
+    <circle cx="150" cy="176" r="4"/>
+    <circle cx="150" cy="200" r="4"/>
+    <circle cx="150" cy="224" r="4"/>
+    <path d="M60 306h180"/>
+    <path d="M52 306c10-10 24-10 34 0"/>
+    <path d="M214 306c10-10 24-10 34 0"/>
+  </g>
+</svg>

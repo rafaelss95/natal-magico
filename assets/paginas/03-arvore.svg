@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com uma árvore de Natal enfeitada e presentes.">
+  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M152.5 19.4 154.4 31.6 167 33.2 155.9 39 156.9 49.4 149 42.9 138.4 47.7 143.9 37 134.8 28.4 147.1 30.3Z"/>
+    <path d="M150 64L188 126H164L204 188H176L220 254H80L124 188H96L136 126H112Z"/>
+    <path d="M138 254V288H162V254"/>
+    <path d="M108 148C130 158 170 158 192 148"/>
+    <path d="M92 210C122 222 178 222 208 210"/>
+    <circle cx="128" cy="140" r="6"/>
+    <circle cx="172" cy="140" r="6"/>
+    <circle cx="150" cy="168" r="6"/>
+    <circle cx="116" cy="198" r="6"/>
+    <circle cx="184" cy="198" r="6"/>
+    <circle cx="150" cy="232" r="6"/>
+    <circle cx="104" cy="238" r="5"/>
+    <circle cx="196" cy="238" r="5"/>
+    <rect x="70" y="288" width="42" height="30"/>
+    <path d="M91 288V318M70 303H112"/>
+    <rect x="188" y="294" width="38" height="24"/>
+    <path d="M207 294V318M188 306H226"/>
+    <path d="M46 318h208"/>
+  </g>
+</svg>
