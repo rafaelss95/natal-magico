@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14392b">
+  <script>
+    (function () {
+      var theme = "claro";
+      try {
+        var stored = localStorage.getItem("natal-magico-tema");
+        if (stored === "claro" || stored === "escuro") theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "escuro";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-tema", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "escuro" ? "#0c1c16" : "#14392b");
+    })();
+  </script>
   <meta name="description" content="Natal Mágico: livro digital de colorir em PDF A4 com 24 aventuras em uma floresta de Natal. Em breve.">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta property="og:type" content="website">
@@ -93,10 +106,20 @@
       </svg>
       <span class="brand-text">Natal <b>Mágico</b></span>
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
-      <a href="#livro">O livro</a><a href="#para-quem">Para quem é</a><a href="#aventuras">As aventuras</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a><span class="nav-status"><i></i> Em preparação</span>
-    </nav>
+    <div class="header-tools">
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#livro">O livro</a><a href="#para-quem">Para quem é</a><a href="#aventuras">As aventuras</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a><span class="nav-status"><i></i> Em preparação</span>
+      </nav>
+      <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Modo escuro">
+        <span class="theme-switch-track" aria-hidden="true">
+          <svg class="theme-switch-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 2.1 14.1 8.4 20.8 9.2 15.6 13.4 17.4 20.2 12 16.5 6.8 20 8.6 13.2 3.2 9.3 9.7 8.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="theme-switch-label">Modo escuro</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
   </header>
 
   <main id="conteudo">
@@ -188,8 +211,8 @@
       <div class="reel-tools reveal">
         <p class="hand">as páginas do livro</p>
         <div class="reel-controls">
-          <button class="reel-btn" type="button" data-reel-prev aria-label="Ver páginas anteriores">←</button>
-          <button class="reel-btn" type="button" data-reel-next aria-label="Ver próximas páginas">→</button>
+          <button class="reel-btn" type="button" data-reel-prev aria-label="← Ver páginas anteriores">←</button>
+          <button class="reel-btn" type="button" data-reel-next aria-label="Ver próximas páginas →">→</button>
         </div>
       </div>
       <div class="reel reveal" style="--d:160ms">
@@ -361,5 +384,13 @@
     </div>
     <small class="reveal" style="--d:90ms">© <span id="year"></span> Natal Mágico</small>
   </footer>
+  <script>
+    (function () {
+      var on = document.documentElement.getAttribute("data-tema") === "escuro";
+      document.querySelectorAll(".theme-switch").forEach(function (button) {
+        button.setAttribute("aria-checked", on ? "true" : "false");
+      });
+    })();
+  </script>
 </body>
 </html>

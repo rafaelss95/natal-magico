@@ -1,5 +1,55 @@
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/* tema: na primeira visita vale o sistema; o clique fica guardado */
+const themeKey = "natal-magico-tema";
+const themeRoot = document.documentElement;
+
+const readStoredTheme = () => {
+  try {
+    const value = localStorage.getItem(themeKey);
+    return value === "claro" || value === "escuro" ? value : null;
+  } catch (error) {
+    return null;
+  }
+};
+
+const systemTheme = () => (window.matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro");
+
+const applyTheme = (theme) => {
+  themeRoot.setAttribute("data-tema", theme);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", theme === "escuro" ? "#0c1c16" : "#14392b");
+  const on = theme === "escuro";
+  document.querySelectorAll(".theme-switch").forEach((button) => {
+    button.setAttribute("aria-checked", String(on));
+  });
+};
+
+applyTheme(themeRoot.getAttribute("data-tema") === "escuro" || themeRoot.getAttribute("data-tema") === "claro"
+  ? themeRoot.getAttribute("data-tema")
+  : systemTheme());
+
+document.querySelectorAll(".theme-switch").forEach((button) => {
+  button.addEventListener("click", () => {
+    const next = themeRoot.getAttribute("data-tema") === "escuro" ? "claro" : "escuro";
+    try {
+      localStorage.setItem(themeKey, next);
+    } catch (error) {
+      /* a escolha vale nesta visita mesmo se o navegador recusar o armazenamento */
+    }
+    applyTheme(next);
+  });
+});
+
+const themeMedia = window.matchMedia("(prefers-color-scheme: dark)");
+const onSystemTheme = () => {
+  if (readStoredTheme()) return;
+  applyTheme(systemTheme());
+};
+if (typeof themeMedia.addEventListener === "function") themeMedia.addEventListener("change", onSystemTheme);
+
+requestAnimationFrame(() => themeRoot.classList.add("theme-ready"));
+
 const yearEl = document.querySelector("#year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 

@@ -1,15 +1,44 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14392b">
   <meta name="robots" content="noindex, nofollow">
   <title>Privacidade | Natal Mágico</title>
+  <script>
+    (function () {
+      var theme = "claro";
+      try {
+        var stored = localStorage.getItem("natal-magico-tema");
+        if (stored === "claro" || stored === "escuro") theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "escuro";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-tema", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "escuro" ? "#0c1c16" : "#14392b");
+    })();
+  </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="legal-page">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">Natal <b>Mágico</b></span></a><a class="text-link" href="index.html">Voltar ao Natal Mágico</a></header>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">Natal <b>Mágico</b></span></a>
+    <div class="header-tools">
+      <a class="text-link" href="index.html">Voltar ao Natal Mágico</a>
+      <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Modo escuro">
+        <span class="theme-switch-track" aria-hidden="true">
+          <svg class="theme-switch-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 2.1 14.1 8.4 20.8 9.2 15.6 13.4 17.4 20.2 12 16.5 6.8 20 8.6 13.2 3.2 9.3 9.7 8.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="theme-switch-label">Modo escuro</span>
+      </button>
+    </div>
+  </header>
   <main id="conteudo" class="legal">
     <p class="eyebrow">Natal Mágico</p>
     <h1>Privacidade</h1>
@@ -21,5 +50,13 @@
     <p>Esta informação deverá ser revisada e atualizada pela equipe responsável antes da abertura do cadastro.</p>
   </main>
   <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">Natal <b>Mágico</b></span></a><p>Histórias para imaginar, criar e guardar.</p><div class="footer-links"><a href="index.html#duvidas">Dúvidas</a><a href="termos.html">Termos de uso</a></div><small>© <span id="year"></span> Natal Mágico</small></footer>
+  <script>
+    (function () {
+      var on = document.documentElement.getAttribute("data-tema") === "escuro";
+      document.querySelectorAll(".theme-switch").forEach(function (button) {
+        button.setAttribute("aria-checked", on ? "true" : "false");
+      });
+    })();
+  </script>
 </body>
 </html>
