@@ -168,6 +168,36 @@ nav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
+if (nav) {
+  const here = location.pathname.split("/").pop() || "index.html";
+  [...nav.querySelectorAll("a")].forEach((link) => {
+    const file = (link.getAttribute("href") || "").split("#")[0];
+    if (file && file === here) link.setAttribute("aria-current", "page");
+  });
+
+  const spyLinks = [...nav.querySelectorAll("a[href^='#']")];
+  const sections = spyLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+  if (sections.length) {
+    const markSection = () => {
+      const line = (document.querySelector(".site-header")?.offsetHeight ?? 86) + 48;
+      let current = null;
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= line) current = section;
+      });
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8;
+      if (atEnd) current = sections[sections.length - 1];
+      spyLinks.forEach((link) => {
+        const on = current && link.getAttribute("href") === `#${current.id}`;
+        if (on) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    };
+    markSection();
+    window.addEventListener("scroll", markSection, { passive: true });
+    window.addEventListener("hashchange", () => requestAnimationFrame(markSection));
+  }
+}
+
 /* carrossel de páginas */
 const reel = document.querySelector(".reel-track");
 if (reel) {
