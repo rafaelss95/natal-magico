@@ -275,8 +275,12 @@ p { margin-top: 0; text-wrap: pretty; }
 .numbers span { max-width: 118px; font-size: 11.5px; line-height: 1.4; color: #ffe6d3; }
 
 /* ---------- story ---------- */
-.story { position: relative; padding-block: 108px 96px; display: grid; grid-template-columns: 64px 1.15fr .85fr; align-items: start; gap: 28px; }
-.story-mark { color: var(--berry); padding-top: 6px; }
+.story { position: relative; padding-block: 108px 96px; display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(280px, 420px); align-items: center; gap: 28px 40px; }
+.story-mark { grid-column: 1; grid-row: 1; color: var(--berry); padding-top: 6px; }
+.story-heading { grid-column: 2; grid-row: 1; }
+.story-copy { grid-column: 2; grid-row: 2; }
+.story-scene { grid-column: 3; grid-row: 1 / span 2; margin: 0; }
+.story-scene img { display: block; width: 100%; height: auto; background: var(--snow); border: 1.5px solid var(--line); box-shadow: 8px 10px 0 var(--lift); }
 .story-mark .icon { width: 34px; height: 34px; }
 .story h2 { margin: 0; }
 .story-copy { max-width: 380px; margin: 12px 0 0; color: var(--muted); font-size: 15px; }
@@ -554,8 +558,10 @@ p { margin-top: 0; text-wrap: pretty; }
   .section-wrap { width: calc(100% - 40px); }
   .story { padding-block: 72px; grid-template-columns: 40px 1fr; gap: 14px; }
   .story-mark .icon { width: 27px; height: 27px; }
+  .story-heading, .story-scene { grid-column: 2; grid-row: auto; }
   .story h2 { font-size: 34px; }
   .story-copy { grid-column: 2; margin-top: 0; }
+  .story-scene { max-width: 420px; }
 
   .kid { padding-block: 10px 80px; grid-template-columns: 1fr; gap: 44px; }
   .kid-art { max-width: 360px; margin-inline: auto; padding: 20px 20px 40px; }
