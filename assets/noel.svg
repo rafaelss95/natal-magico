@@ -1,51 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="Papai Noel, de barba e gorro, caminha ao lado de Mamãe Noel, que segura um presente.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="Papai Noel, de gorro, barba, cinto e botas, segura um presente ao lado de Mamãe Noel, de coque, vestido e avental.">
   <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M24 226h312"/>
-    <path d="M176 18 181 32 196 34 184 44 188 58 176 50 164 58 168 44 156 34 171 32Z"/>
+    <path d="M20 228h320"/>
+    <path d="M176 16 181 30 196 32 184 42 188 56 176 48 164 56 168 42 156 32 171 30Z"/>
 
-    <path d="M78 214c-2 8 8 14 20 10"/>
-    <path d="M112 214c0 10 14 12 22 4"/>
-    <path d="M62 138c-8 24-10 52 8 76h72c14-24 12-52 4-76-8 12-24 18-42 18s-34-6-42-18z"/>
-    <path d="M78 186h64"/>
-    <rect x="102" y="176" width="16" height="18" rx="3"/>
-    <path d="M74 158c-18 6-30 16-28 26"/>
-    <path d="M34 176c-12 0-18 12-8 20 8 6 20 4 24-6 2-8-4-14-10-14z"/>
-    <path d="M30 172c6 4 14 4 18 0"/>
-    <path d="M146 154c10-14 12-28 4-38"/>
-    <circle cx="148" cy="112" r="8"/>
-    <circle cx="108" cy="112" r="34"/>
-    <path d="M78 118c4 26 16 40 30 40s26-14 30-40"/>
-    <path d="M86 132c8 8 16 12 22 12s14-4 22-12"/>
-    <path d="M76 96c6-34 58-34 64 0"/>
-    <path d="M70 98h76"/>
-    <path d="M120 78c8-10 18-8 20 0"/>
-    <circle cx="142" cy="74" r="7"/>
-    <path d="M92 108c5 5 12 5 16 0"/>
-    <path d="M114 108c5 5 12 5 16 0"/>
-    <circle cx="100" cy="122" r="2.2" fill="#20362b" stroke="none"/>
-    <path d="M98 124c6 5 14 5 20 0"/>
+    <path d="M62 186v22c0 10-24 12-26 2v-10c0-6 10-10 16-8z"/>
+    <path d="M112 186v22c0 10 24 12 26 2v-10c0-6-10-10-16-8z"/>
+    <path d="M68 108c-22 10-28 40-20 68 4 10 16 14 40 14s36-4 40-14c8-28 2-58-20-68-8 8-18 8-20 8s-12 0-20-8z"/>
+    <path d="M58 150h20M102 150h20"/>
+    <path d="M58 162h20M102 162h20"/>
+    <rect x="78" y="146" width="24" height="20" rx="3"/>
+    <path d="M86 146v20"/>
+    <circle cx="96" cy="156" r="2.2"/>
+    <path d="M64 112c-16 6-26 16-26 30 0 8 10 8 12 0 4-8 8-18 12-26"/>
+    <path d="M116 112c16 6 26 16 26 30 0 8-10 8-12 0-4-8-8-18-12-26"/>
+    <rect x="22" y="128" width="26" height="22" rx="2"/>
+    <path d="M35 128v22M22 139h26"/>
+    <path d="M28 128c-4-8 4-10 7-2"/>
+    <path d="M42 128c4-8-4-10-7-2"/>
+    <path d="M70 100c-14 8-20 22-12 36 6 8 48 8 56 0 8-14 2-28-12-36-8 6-14 6-16 6s-8 0-16-6z"/>
+    <path d="M72 98a20 20 0 0 1 36 0"/>
+    <path d="M78 78c8 6 22 5 30-2-8 2-22 3-30 2z"/>
+    <path d="M82 76c6-24 16-32 30-24 8 6 10 0 16-10"/>
+    <circle cx="132" cy="40" r="7"/>
+    <circle cx="82" cy="90" r="3"/>
+    <circle cx="98" cy="90" r="3"/>
+    <circle cx="82" cy="90" r="1" fill="#20362b" stroke="none"/>
+    <circle cx="98" cy="90" r="1" fill="#20362b" stroke="none"/>
+    <path d="M84 98c3 3 8 3 11 0"/>
+    <path d="M76 102c4 4 8 4 12 0"/>
+    <path d="M90 102c4 4 8 4 12 0"/>
 
-    <ellipse cx="236" cy="216" rx="15" ry="9"/>
-    <ellipse cx="274" cy="216" rx="15" ry="9"/>
-    <path d="M214 142c-6 22-8 50 4 72h78c10-22 8-50 2-72-8 10-24 16-42 16s-34-6-42-16z"/>
-    <path d="M228 192h58"/>
-    <path d="M238 150h36l6 42h-48z"/>
-    <path d="M220 160c-16 8-24 22-16 34"/>
-    <circle cx="198" cy="196" r="8"/>
-    <rect x="178" y="172" width="22" height="18" rx="2"/>
-    <path d="M189 172v18M178 181h22"/>
-    <path d="M292 158c14 8 18 22 10 34"/>
-    <circle cx="306" cy="196" r="8"/>
-    <circle cx="256" cy="116" r="32"/>
-    <circle cx="256" cy="72" r="13"/>
-    <path d="M228 116c2-30 18-48 28-48s26 18 28 48"/>
-    <path d="M244 66c-10-8-10-18 2-16 6 6 8 12 10 16"/>
-    <path d="M268 66c10-8 10-18-2-16-6 6-8 12-10 16"/>
-    <circle cx="256" cy="68" r="3.5"/>
-    <path d="M240 114c5 5 12 5 16 0"/>
-    <path d="M262 114c5 5 12 5 16 0"/>
-    <path d="M242 132c8 7 20 7 28 0"/>
-    <path d="M230 124c4 2 8 2 10 0"/>
-    <path d="M272 124c4 2 8 2 10 0"/>
+    <ellipse cx="230" cy="220" rx="13" ry="7"/>
+    <ellipse cx="286" cy="220" rx="13" ry="7"/>
+    <path d="M236 96c-8 6-6 20-2 28l-28 90h108l-28-90c4-8 6-22-2-28-8 6-16 8-24 8s-16-2-24-8z"/>
+    <path d="M228 100c8 12 52 12 60 0"/>
+    <path d="M228 100c-4 10 0 22 10 24"/>
+    <path d="M288 100c4 10 0 22-10 24"/>
+    <path d="M246 108l-2 18h28l-2-18z"/>
+    <path d="M246 108l-10-12"/>
+    <path d="M270 108l10-12"/>
+    <path d="M230 126h56"/>
+    <path d="M234 126l-8 62c22 8 48 8 66 0l-8-62"/>
+    <path d="M248 150h20v16h-20z"/>
+    <circle cx="258" cy="70" r="20"/>
+    <circle cx="258" cy="44" r="10"/>
+    <path d="M242 58c-6 10-4 26 2 34"/>
+    <path d="M274 58c6 10 4 26-2 34"/>
+    <path d="M266 38c8-6 14 0 8 6 6 4 0 8-6 4"/>
+    <circle cx="268" cy="42" r="2"/>
+    <circle cx="250" cy="70" r="3.2"/>
+    <circle cx="266" cy="70" r="3.2"/>
+    <circle cx="250" cy="70" r="1.1" fill="#20362b" stroke="none"/>
+    <circle cx="266" cy="70" r="1.1" fill="#20362b" stroke="none"/>
+    <path d="M248 80c4 4 16 4 20 0"/>
   </g>
 </svg>
