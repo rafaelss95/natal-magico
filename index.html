@@ -176,7 +176,7 @@
         <div class="assemble-side">
           <h3 class="assemble-title">Monte sua própria história.</h3>
           <p class="assemble-help">As peças começam fora da página. Toque ou arraste cada uma até o tracejado com o mesmo nome. Toque de novo para tirar.</p>
-          <div class="assemble-tray" aria-label="Peças fora da página">
+          <div class="assemble-tray" role="group" aria-label="Peças fora da página">
             <div class="piece-home" data-home="estrela">
               <span class="home-label">estrela na página</span>
               <button class="piece" type="button" data-piece="estrela" aria-pressed="false" aria-label="Estrela">
@@ -213,8 +213,8 @@
       <div class="reel-tools reveal">
         <p class="hand">as páginas do livro</p>
         <div class="reel-controls">
-          <button class="reel-btn" type="button" data-reel-prev aria-label="← Ver páginas anteriores">←</button>
-          <button class="reel-btn" type="button" data-reel-next aria-label="Ver próximas páginas →">→</button>
+          <button class="reel-btn" type="button" data-reel-prev aria-label="Ver páginas anteriores"><span aria-hidden="true">←</span></button>
+          <button class="reel-btn" type="button" data-reel-next aria-label="Ver próximas páginas"><span aria-hidden="true">→</span></button>
         </div>
       </div>
       <div class="reel reveal" style="--d:160ms">

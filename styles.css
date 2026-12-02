@@ -116,6 +116,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .reel-track:focus-
   outline-offset: 3px;
   box-shadow: 0 0 0 3px #fffdf6;
 }
+html[data-tema="escuro"] :is(a, button, summary, .reel-track):focus-visible {
+  outline-color: #f3d99e;
+  box-shadow: 0 0 0 3px #12261e;
+}
 button, a { -webkit-tap-highlight-color: transparent; }
 img, svg { max-width: 100%; }
 
@@ -287,6 +291,13 @@ h2:has(+ .section-lead) { margin-bottom: 8px; }
 .story-copy { grid-column: 2; grid-row: 2; }
 .story-scene { grid-column: 3; grid-row: 1 / span 2; margin: 0; }
 .story-scene img { display: block; width: 100%; height: auto; background: var(--snow); border: 1.5px solid var(--line); box-shadow: 8px 10px 0 var(--lift); }
+html[data-tema="escuro"] .story-scene img,
+html[data-tema="escuro"] .noel-art img {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  filter: brightness(0) invert(0.9) sepia(0.22);
+}
 .story-mark .icon { width: 34px; height: 34px; }
 .story h2 { margin: 0; }
 .story-copy { max-width: 380px; margin: 12px 0 0; color: var(--muted); font-size: 15px; }
@@ -336,7 +347,7 @@ h2:has(+ .section-lead) { margin-bottom: 8px; }
 .slot.is-hot { border-color: var(--berry-sheet); background: rgba(181, 50, 63, .08); }
 .slot:has(.is-placed) { border-color: transparent; background: transparent; }
 .slot-ghost { width: 72%; height: 72%; color: var(--guide); opacity: 1; }
-.slot-name { position: absolute; left: 4px; right: 4px; bottom: 4px; text-align: center; font-family: var(--hand); font-size: 16px; line-height: 1; color: var(--guide); pointer-events: none; }
+.slot-name { position: absolute; left: 4px; right: 4px; bottom: 4px; text-align: center; font-family: var(--hand); font-size: 16px; line-height: 1; color: #5e4636; pointer-events: none; }
 .slot:has(.is-placed) .slot-ghost,
 .slot:has(.is-placed) .slot-name { opacity: 0; }
 .assemble-tray { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; }
