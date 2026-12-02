@@ -1,57 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="Papai Noel, de gorro, barba, cinto e botas, segura um presente ao lado de Mamãe Noel, de coque, vestido e avental.">
-  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M20 228h320"/>
-    <path d="M176 16 181 30 196 32 184 42 188 56 176 48 164 56 168 42 156 32 171 30Z"/>
-
-    <path d="M62 186v22c0 10-24 12-26 2v-10c0-6 10-10 16-8z"/>
-    <path d="M112 186v22c0 10 24 12 26 2v-10c0-6-10-10-16-8z"/>
-    <path d="M68 108c-22 10-28 40-20 68 4 10 16 14 40 14s36-4 40-14c8-28 2-58-20-68-8 8-18 8-20 8s-12 0-20-8z"/>
-    <path d="M58 150h20M102 150h20"/>
-    <path d="M58 162h20M102 162h20"/>
-    <rect x="78" y="146" width="24" height="20" rx="3"/>
-    <path d="M86 146v20"/>
-    <circle cx="96" cy="156" r="2.2"/>
-    <path d="M64 112c-16 6-26 16-26 30 0 8 10 8 12 0 4-8 8-18 12-26"/>
-    <path d="M116 112c16 6 26 16 26 30 0 8-10 8-12 0-4-8-8-18-12-26"/>
-    <rect x="22" y="128" width="26" height="22" rx="2"/>
-    <path d="M35 128v22M22 139h26"/>
-    <path d="M28 128c-4-8 4-10 7-2"/>
-    <path d="M42 128c4-8-4-10-7-2"/>
-    <path d="M70 100c-14 8-20 22-12 36 6 8 48 8 56 0 8-14 2-28-12-36-8 6-14 6-16 6s-8 0-16-6z"/>
-    <path d="M72 98a20 20 0 0 1 36 0"/>
-    <path d="M78 78c8 6 22 5 30-2-8 2-22 3-30 2z"/>
-    <path d="M82 76c6-24 16-32 30-24 8 6 10 0 16-10"/>
-    <circle cx="132" cy="40" r="7"/>
-    <circle cx="82" cy="90" r="3"/>
-    <circle cx="98" cy="90" r="3"/>
-    <circle cx="82" cy="90" r="1" fill="#20362b" stroke="none"/>
-    <circle cx="98" cy="90" r="1" fill="#20362b" stroke="none"/>
-    <path d="M84 98c3 3 8 3 11 0"/>
-    <path d="M76 102c4 4 8 4 12 0"/>
-    <path d="M90 102c4 4 8 4 12 0"/>
-
-    <ellipse cx="230" cy="220" rx="13" ry="7"/>
-    <ellipse cx="286" cy="220" rx="13" ry="7"/>
-    <path d="M236 96c-8 6-6 20-2 28l-28 90h108l-28-90c4-8 6-22-2-28-8 6-16 8-24 8s-16-2-24-8z"/>
-    <path d="M228 100c8 12 52 12 60 0"/>
-    <path d="M228 100c-4 10 0 22 10 24"/>
-    <path d="M288 100c4 10 0 22-10 24"/>
-    <path d="M246 108l-2 18h28l-2-18z"/>
-    <path d="M246 108l-10-12"/>
-    <path d="M270 108l10-12"/>
-    <path d="M230 126h56"/>
-    <path d="M234 126l-8 62c22 8 48 8 66 0l-8-62"/>
-    <path d="M248 150h20v16h-20z"/>
-    <circle cx="258" cy="70" r="20"/>
-    <circle cx="258" cy="44" r="10"/>
-    <path d="M242 58c-6 10-4 26 2 34"/>
-    <path d="M274 58c6 10 4 26-2 34"/>
-    <path d="M266 38c8-6 14 0 8 6 6 4 0 8-6 4"/>
-    <circle cx="268" cy="42" r="2"/>
-    <circle cx="250" cy="70" r="3.2"/>
-    <circle cx="266" cy="70" r="3.2"/>
-    <circle cx="250" cy="70" r="1.1" fill="#20362b" stroke="none"/>
-    <circle cx="266" cy="70" r="1.1" fill="#20362b" stroke="none"/>
-    <path d="M248 80c4 4 16 4 20 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="Papai Noel, de gorro vermelho, barba branca, cinto e saco, ao lado da Mamãe Noel, de coque, óculos, vestido longo e avental.">
+  <path d="M24 204h312" fill="none" stroke="#20362b" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M176 22 181 36 196 38 184 48 188 62 176 54 164 62 168 48 156 38 171 36Z" fill="#f3c86d" stroke="#20362b" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="translate(-2 22) scale(.55)">
+<g>
+    <!-- sack behind the arm -->
+    <path d="M38 200c-18 16-22 52-6 70 14 14 46 12 54-6 4-14-2-28-8-36 10-6 12-20 4-28-14-6-30-6-44 0z" fill="#c4894a" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M48 214c12-4 24 4 26 12" fill="none" stroke="#fff7e6" stroke-width="3" stroke-linecap="round"/>
+    <!-- boots, tall and black -->
+    <path d="M112 262h26v52c0 8-8 14-16 14h-28c-14 0-22-10-18-22l8-20c4-10 14-24 28-24z" fill="#1c1612"/>
+    <path d="M198 262h26c14 0 24 14 28 24l8 20c4 12-4 22-18 22h-28c-8 0-16-6-16-14v-52z" fill="#1c1612"/>
+    <!-- round red coat -->
+    <path d="M108 176c-40 20-48 70-28 112 8 16 40 26 88 26s80-10 88-26c20-42 12-92-28-112-22 14-52 18-60 18s-38-4-60-18z" fill="#c0392b" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- sleeves -->
+    <path d="M108 190c-26 8-44 26-40 46 10 4 18-4 14-12 6-14 16-24 28-30z" fill="#c0392b" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M228 190c26 8 44 26 40 46-10 4-18-4-14-12-6-14-16-24-28-30z" fill="#c0392b" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="64" cy="236" r="14" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="272" cy="236" r="14" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- belt on the belly, in front -->
+    <rect x="100" y="228" width="136" height="24" rx="4" fill="#1c1612"/>
+    <rect x="146" y="220" width="44" height="40" rx="5" fill="#f3c86d" stroke="#8a6a28" stroke-width="2"/>
+    <rect x="164" y="220" width="8" height="40" fill="#1c1612"/>
+    <circle cx="178" cy="240" r="4.5" fill="#1c1612"/>
+    <!-- white fur at the hem -->
+    <g fill="#fffaf3" stroke="#20362b" stroke-width="1.8">
+      <circle cx="104" cy="292" r="10"/>
+      <circle cx="126" cy="300" r="10"/>
+      <circle cx="148" cy="292" r="10"/>
+      <circle cx="170" cy="300" r="10"/>
+      <circle cx="192" cy="292" r="10"/>
+      <circle cx="214" cy="300" r="10"/>
+      <circle cx="234" cy="290" r="9"/>
+    </g>
+    <!-- beard: cheeks to upper chest, not over the belt -->
+    <path d="M124 118c-26 12-40 36-30 62 8 18 40 28 74 26 34 2 66-8 74-26 10-26-4-50-30-62-14 14-36 16-44 16s-30-2-44-16z" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- skin window: forehead, eyes, nose, smile -->
+    <ellipse cx="168" cy="104" rx="28" ry="20" fill="#f6d7b0"/>
+    <!-- hat -->
+    <path d="M138 86c6-40 36-58 68-46 16 8 28 2 40-16-6 18 0 26 10 30-24 6-48 2-66 16-14 10-38 18-52 16z" fill="#c0392b" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M132 78h74c2 16-74 20-74 4z" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="258" cy="30" r="15" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- features, even eyes, no glasses -->
+    <circle cx="156" cy="100" r="5" fill="#fff" stroke="#20362b" stroke-width="1.4"/>
+    <circle cx="180" cy="100" r="5" fill="#fff" stroke="#20362b" stroke-width="1.4"/>
+    <circle cx="156" cy="101" r="2.2" fill="#20362b"/>
+    <circle cx="180" cy="101" r="2.2" fill="#20362b"/>
+    <path d="M150 92c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M174 92c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="168" cy="112" rx="5" ry="3.5" fill="#e7a090"/>
+    <path d="M158 118c4 4 16 4 20 0" fill="none" stroke="#c45a4a" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M146 122c8 10 16 10 24 0-8 4-16 4-24 0z" fill="#fffaf3" stroke="#20362b" stroke-width="1.8"/>
+    <path d="M168 122c8 10 16 10 24 0-8 4-16 4-24 0z" fill="#fffaf3" stroke="#20362b" stroke-width="1.8"/>
+    <ellipse cx="140" cy="114" rx="6" ry="3.5" fill="#f0b0a0"/>
+    <ellipse cx="196" cy="114" rx="6" ry="3.5" fill="#f0b0a0"/>
+  </g>
+  </g>
+  <g transform="translate(178 30) scale(.52)">
+<g>
+    <ellipse cx="116" cy="322" rx="16" ry="9" fill="#1c1612"/>
+    <ellipse cx="196" cy="322" rx="16" ry="9" fill="#1c1612"/>
+    <!-- long dress, narrow waist, full skirt -->
+    <path d="M132 148c-8 8-6 22-2 32l-46 136h152l-46-136c4-10 6-24-2-32-12 8-22 10-28 10s-16-2-28-10z" fill="#8d3048" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- shawl on the shoulders only -->
+    <path d="M118 140c10 8 28 4 40-6 12 10 30 14 42 6 8 10 4 18-6 22-20 6-56 6-76 0-10-4-12-12 0-22z" fill="#e7b7b0" stroke="#20362b" stroke-width="2.2"/>
+    <!-- apron -->
+    <path d="M140 156h36v26h-36z" fill="#fffaf3" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M140 160l-14-18" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M176 160l14-18" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M122 182h72l-8 104h-56z" fill="#fffaf3" stroke="#20362b" stroke-width="2.2"/>
+    <rect x="146" y="214" width="24" height="18" rx="2" fill="none" stroke="#20362b" stroke-width="2"/>
+    <!-- sleeves and hands -->
+    <path d="M128 158c-20 14-26 34-14 48" fill="none" stroke="#8d3048" stroke-width="14" stroke-linecap="round"/>
+    <path d="M188 158c20 14 26 34 14 48" fill="none" stroke="#8d3048" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="108" cy="210" r="11" fill="#f6d7b0" stroke="#20362b" stroke-width="2"/>
+    <circle cx="208" cy="210" r="11" fill="#f6d7b0" stroke="#20362b" stroke-width="2"/>
+    <!-- short white hair at the jaw, not a beard -->
+    <path d="M128 96c-8 10-6 22 2 28 2-12 2-20 8-28z" fill="#f7f1e6" stroke="#20362b" stroke-width="1.8"/>
+    <path d="M188 96c8 10 6 22-2 28-2-12-2-20-8-28z" fill="#f7f1e6" stroke="#20362b" stroke-width="1.8"/>
+    <circle cx="158" cy="88" r="30" fill="#f6d7b0" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="158" cy="52" r="16" fill="#f7f1e6" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M170 46c10-8 18 0 10 6 8 4 0 10-8 5" fill="#c0392b" stroke="#20362b" stroke-width="1.5"/>
+    <!-- glasses -->
+    <circle cx="146" cy="88" r="10" fill="#fffdf8" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="170" cy="88" r="10" fill="#fffdf8" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M156 88h4" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M136 86c-8 0-12 4-12 10" fill="none" stroke="#20362b" stroke-width="2"/>
+    <path d="M180 86c8 0 12 4 12 10" fill="none" stroke="#20362b" stroke-width="2"/>
+    <circle cx="146" cy="89" r="2.2" fill="#20362b"/>
+    <circle cx="170" cy="89" r="2.2" fill="#20362b"/>
+    <path d="M140 78c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M164 78c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M146 102c5 6 20 6 26 0" fill="none" stroke="#c45a4a" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="132" cy="98" rx="5" ry="3" fill="#f0b0a0"/>
+    <ellipse cx="184" cy="98" rx="5" ry="3" fill="#f0b0a0"/>
+  </g>
   </g>
 </svg>

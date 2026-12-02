@@ -1,37 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com a Mamãe Noel: coque com laço, vestido, xale e avental.">
-  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M28 326h244"/>
-    <ellipse cx="108" cy="312" rx="16" ry="8"/>
-    <ellipse cx="192" cy="312" rx="16" ry="8"/>
-    <path d="M128 124c-18 10-14 36-4 48l-46 130h152l-46-130c10-12 14-38-4-48-12 10-24 12-26 12s-14-2-26-12z"/>
-    <path d="M114 130c10 20 62 20 72 0"/>
-    <path d="M114 130c-6 14-2 30 12 34"/>
-    <path d="M186 130c6 14 2 30-12 34"/>
-    <path d="M138 142l-4 26h32l-4-26z"/>
-    <path d="M138 142l-14-16"/>
-    <path d="M162 142l14-16"/>
-    <path d="M114 168h72"/>
-    <path d="M118 168l-10 86c30 10 64 10 90 0l-10-86"/>
-    <path d="M136 202h28v20h-28z"/>
-    <path d="M186 164c14-8 22 6 8 10 12 6 2 18-10 10"/>
-    <circle cx="188" cy="170" r="2.2"/>
-    <path d="M126 148c-22 10-32 32-22 48 6 8 16 4 14-4 0-14 6-28 14-38"/>
-    <path d="M174 148c22 10 32 32 22 48-6 8-16 4-14-4 0-14-6-28-14-38"/>
-    <circle cx="150" cy="88" r="28"/>
-    <circle cx="150" cy="52" r="14"/>
-    <path d="M126 72c-10 14-8 38 2 48"/>
-    <path d="M174 72c10 14 8 38-2 48"/>
-    <path d="M162 44c12-10 22 0 12 8 10 6 2 14-10 6"/>
-    <circle cx="164" cy="48" r="2.4"/>
-    <path d="M162 52c-4 8 2 12-2 16"/>
-    <circle cx="138" cy="88" r="4.8"/>
-    <circle cx="162" cy="88" r="4.8"/>
-    <circle cx="138" cy="88" r="1.6" fill="#20362b" stroke="none"/>
-    <circle cx="162" cy="88" r="1.6" fill="#20362b" stroke="none"/>
-    <path d="M130 78c4-3 10-3 14 0"/>
-    <path d="M156 78c4-3 10-3 14 0"/>
-    <path d="M136 100c6 6 22 6 28 0"/>
-    <path d="M124 94c4 2 8 1 10 0"/>
-    <path d="M166 94c4 2 8 1 10 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 370" role="img" aria-label="Página com a Mamãe Noel de livro infantil: coque branco, óculos, xale, vestido longo e avental.">
+<g transform="translate(28 10)">
+    <path d="M20 338h280" fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="116" cy="322" rx="16" ry="9" fill="#1c1612"/>
+    <ellipse cx="196" cy="322" rx="16" ry="9" fill="#1c1612"/>
+    <!-- long dress, narrow waist, full skirt -->
+    <path d="M132 148c-8 8-6 22-2 32l-46 136h152l-46-136c4-10 6-24-2-32-12 8-22 10-28 10s-16-2-28-10z" fill="#8d3048" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- shawl on the shoulders only -->
+    <path d="M118 140c10 8 28 4 40-6 12 10 30 14 42 6 8 10 4 18-6 22-20 6-56 6-76 0-10-4-12-12 0-22z" fill="#e7b7b0" stroke="#20362b" stroke-width="2.2"/>
+    <!-- apron -->
+    <path d="M140 156h36v26h-36z" fill="#fffaf3" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M140 160l-14-18" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M176 160l14-18" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M122 182h72l-8 104h-56z" fill="#fffaf3" stroke="#20362b" stroke-width="2.2"/>
+    <rect x="146" y="214" width="24" height="18" rx="2" fill="none" stroke="#20362b" stroke-width="2"/>
+    <!-- sleeves and hands -->
+    <path d="M128 158c-20 14-26 34-14 48" fill="none" stroke="#8d3048" stroke-width="14" stroke-linecap="round"/>
+    <path d="M188 158c20 14 26 34 14 48" fill="none" stroke="#8d3048" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="108" cy="210" r="11" fill="#f6d7b0" stroke="#20362b" stroke-width="2"/>
+    <circle cx="208" cy="210" r="11" fill="#f6d7b0" stroke="#20362b" stroke-width="2"/>
+    <!-- short white hair at the jaw, not a beard -->
+    <path d="M128 96c-8 10-6 22 2 28 2-12 2-20 8-28z" fill="#f7f1e6" stroke="#20362b" stroke-width="1.8"/>
+    <path d="M188 96c8 10 6 22-2 28-2-12-2-20-8-28z" fill="#f7f1e6" stroke="#20362b" stroke-width="1.8"/>
+    <circle cx="158" cy="88" r="30" fill="#f6d7b0" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="158" cy="52" r="16" fill="#f7f1e6" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M170 46c10-8 18 0 10 6 8 4 0 10-8 5" fill="#c0392b" stroke="#20362b" stroke-width="1.5"/>
+    <!-- glasses -->
+    <circle cx="146" cy="88" r="10" fill="#fffdf8" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="170" cy="88" r="10" fill="#fffdf8" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M156 88h4" fill="none" stroke="#20362b" stroke-width="2.2"/>
+    <path d="M136 86c-8 0-12 4-12 10" fill="none" stroke="#20362b" stroke-width="2"/>
+    <path d="M180 86c8 0 12 4 12 10" fill="none" stroke="#20362b" stroke-width="2"/>
+    <circle cx="146" cy="89" r="2.2" fill="#20362b"/>
+    <circle cx="170" cy="89" r="2.2" fill="#20362b"/>
+    <path d="M140 78c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M164 78c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M146 102c5 6 20 6 26 0" fill="none" stroke="#c45a4a" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="132" cy="98" rx="5" ry="3" fill="#f0b0a0"/>
+    <ellipse cx="184" cy="98" rx="5" ry="3" fill="#f0b0a0"/>
   </g>
 </svg>

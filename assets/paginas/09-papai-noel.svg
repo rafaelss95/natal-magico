@@ -1,36 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Página para colorir com o Papai Noel: gorro com pompom, barba cheia, barriga redonda, cinto, botas e um presente.">
-  <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M26 324h248"/>
-    <path d="M106 262v38c0 16-40 18-42 2v-16c0-12 16-20 28-16z"/>
-    <path d="M194 262v38c0 16 40 18 42 2v-16c0-12-16-20-28-16z"/>
-    <path d="M114 158c-42 16-54 64-40 112 8 18 32 26 76 26s68-8 76-26c14-48 2-96-40-112-16 12-36 16-36 16s-20-4-36-16z"/>
-    <path d="M86 228h38"/>
-    <path d="M176 228h38"/>
-    <path d="M86 248h38"/>
-    <path d="M176 248h38"/>
-    <rect x="124" y="220" width="52" height="36" rx="6"/>
-    <path d="M140 220v36"/>
-    <circle cx="160" cy="238" r="4"/>
-    <path d="M84 258q18-10 34 0t34 0 34 0 30 0"/>
-    <path d="M116 170c-34 10-58 32-60 56-2 16 18 18 26 4 10-16 20-40 32-54"/>
-    <path d="M184 170c34 10 58 32 60 56 2 16-18 18-26 4-10-16-20-40-32-54"/>
-    <rect x="8" y="196" width="50" height="42" rx="4"/>
-    <path d="M33 196v42M8 217h50"/>
-    <path d="M22 196c-8-14 8-18 11-4"/>
-    <path d="M44 196c8-14-8-18-11-4"/>
-    <path d="M116 148c-26 16-44 40-26 68 14 16 106 16 120 0 18-28 0-52-26-68-18 10-32 12-34 12s-16-2-34-12z"/>
-    <path d="M114 146a38 38 0 0 1 72 0"/>
-    <path d="M122 108c18 12 46 10 64-2-16 4-48 6-64 2z"/>
-    <path d="M130 104c12-46 36-64 64-48 16 12 22 2 32-16"/>
-    <circle cx="234" cy="34" r="14"/>
-    <circle cx="136" cy="124" r="5.5"/>
-    <circle cx="164" cy="124" r="5.5"/>
-    <circle cx="136" cy="124" r="1.8" fill="#20362b" stroke="none"/>
-    <circle cx="164" cy="124" r="1.8" fill="#20362b" stroke="none"/>
-    <path d="M128 112c4-4 12-4 16 0"/>
-    <path d="M156 112c4-4 12-4 16 0"/>
-    <path d="M140 136c5 5 15 5 20 0"/>
-    <path d="M128 146c8 8 14 8 22 0"/>
-    <path d="M150 146c8 8 14 8 22 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 370" role="img" aria-label="Página com o Papai Noel de livro infantil: gorro vermelho com faixa branca e pompom, barba branca cobrindo as bochechas, barriga redonda, cinto preto, botas pretas e um saco.">
+<g transform="translate(10 8)">
+    <path d="M20 348h300" fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round"/>
+    <!-- sack behind the arm -->
+    <path d="M38 200c-18 16-22 52-6 70 14 14 46 12 54-6 4-14-2-28-8-36 10-6 12-20 4-28-14-6-30-6-44 0z" fill="#c4894a" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M48 214c12-4 24 4 26 12" fill="none" stroke="#fff7e6" stroke-width="3" stroke-linecap="round"/>
+    <!-- boots, tall and black -->
+    <path d="M112 262h26v52c0 8-8 14-16 14h-28c-14 0-22-10-18-22l8-20c4-10 14-24 28-24z" fill="#1c1612"/>
+    <path d="M198 262h26c14 0 24 14 28 24l8 20c4 12-4 22-18 22h-28c-8 0-16-6-16-14v-52z" fill="#1c1612"/>
+    <!-- round red coat -->
+    <path d="M108 176c-40 20-48 70-28 112 8 16 40 26 88 26s80-10 88-26c20-42 12-92-28-112-22 14-52 18-60 18s-38-4-60-18z" fill="#c0392b" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- sleeves -->
+    <path d="M108 190c-26 8-44 26-40 46 10 4 18-4 14-12 6-14 16-24 28-30z" fill="#c0392b" stroke="#20362b" stroke-width="2.4"/>
+    <path d="M228 190c26 8 44 26 40 46-10 4-18-4-14-12-6-14-16-24-28-30z" fill="#c0392b" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="64" cy="236" r="14" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="272" cy="236" r="14" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- belt on the belly, in front -->
+    <rect x="100" y="228" width="136" height="24" rx="4" fill="#1c1612"/>
+    <rect x="146" y="220" width="44" height="40" rx="5" fill="#f3c86d" stroke="#8a6a28" stroke-width="2"/>
+    <rect x="164" y="220" width="8" height="40" fill="#1c1612"/>
+    <circle cx="178" cy="240" r="4.5" fill="#1c1612"/>
+    <!-- white fur at the hem -->
+    <g fill="#fffaf3" stroke="#20362b" stroke-width="1.8">
+      <circle cx="104" cy="292" r="10"/>
+      <circle cx="126" cy="300" r="10"/>
+      <circle cx="148" cy="292" r="10"/>
+      <circle cx="170" cy="300" r="10"/>
+      <circle cx="192" cy="292" r="10"/>
+      <circle cx="214" cy="300" r="10"/>
+      <circle cx="234" cy="290" r="9"/>
+    </g>
+    <!-- beard: cheeks to upper chest, not over the belt -->
+    <path d="M124 118c-26 12-40 36-30 62 8 18 40 28 74 26 34 2 66-8 74-26 10-26-4-50-30-62-14 14-36 16-44 16s-30-2-44-16z" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- skin window: forehead, eyes, nose, smile -->
+    <ellipse cx="168" cy="104" rx="28" ry="20" fill="#f6d7b0"/>
+    <!-- hat -->
+    <path d="M138 86c6-40 36-58 68-46 16 8 28 2 40-16-6 18 0 26 10 30-24 6-48 2-66 16-14 10-38 18-52 16z" fill="#c0392b" stroke="#20362b" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M132 78h74c2 16-74 20-74 4z" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <circle cx="258" cy="30" r="15" fill="#fffaf3" stroke="#20362b" stroke-width="2.4"/>
+    <!-- features, even eyes, no glasses -->
+    <circle cx="156" cy="100" r="5" fill="#fff" stroke="#20362b" stroke-width="1.4"/>
+    <circle cx="180" cy="100" r="5" fill="#fff" stroke="#20362b" stroke-width="1.4"/>
+    <circle cx="156" cy="101" r="2.2" fill="#20362b"/>
+    <circle cx="180" cy="101" r="2.2" fill="#20362b"/>
+    <path d="M150 92c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M174 92c3-3 8-3 11 0" fill="none" stroke="#8a5a3a" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="168" cy="112" rx="5" ry="3.5" fill="#e7a090"/>
+    <path d="M158 118c4 4 16 4 20 0" fill="none" stroke="#c45a4a" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M146 122c8 10 16 10 24 0-8 4-16 4-24 0z" fill="#fffaf3" stroke="#20362b" stroke-width="1.8"/>
+    <path d="M168 122c8 10 16 10 24 0-8 4-16 4-24 0z" fill="#fffaf3" stroke="#20362b" stroke-width="1.8"/>
+    <ellipse cx="140" cy="114" rx="6" ry="3.5" fill="#f0b0a0"/>
+    <ellipse cx="196" cy="114" rx="6" ry="3.5" fill="#f0b0a0"/>
   </g>
 </svg>
