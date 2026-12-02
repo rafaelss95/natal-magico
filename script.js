@@ -279,17 +279,37 @@ if (reel) {
   syncReel();
 }
 
-/* montar a página: demo em loop até a pessoa arrastar ou tocar */
+/* ilustrações acompanham o scroll, bem pouco, para o texto continuar legível */
+const tiltItems = [...document.querySelectorAll("[data-tilt]")];
+if (!reducedMotion && tiltItems.length) {
+  let tiltTick = false;
+  const updateTilt = () => {
+    const mid = window.innerHeight * 0.55;
+    tiltItems.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      const delta = (rect.top + rect.height / 2 - mid) / window.innerHeight;
+      const shift = Math.max(-14, Math.min(14, -delta * 20));
+      el.style.transform = `translate3d(0, ${shift.toFixed(1)}px, 0)`;
+    });
+    tiltTick = false;
+  };
+  const requestTilt = () => {
+    if (tiltTick) return;
+    tiltTick = true;
+    requestAnimationFrame(updateTilt);
+  };
+  updateTilt();
+  window.addEventListener("scroll", requestTilt, { passive: true });
+  window.addEventListener("resize", requestTilt);
+}
+
+/* montar a página: as peças começam fora e entram no tracejado */
 const assemble = document.querySelector("[data-assemble]");
 if (assemble) {
   const pieces = [...assemble.querySelectorAll(".piece")];
   const slots = [...assemble.querySelectorAll(".slot")];
   const status = assemble.querySelector("[data-assemble-status]");
-  const order = ["estrela", "rena", "arvore", "presente"];
-  const ease = "transform .7s cubic-bezier(.22,1,.36,1)";
-  let userOn = false;
-  let demoTimer = 0;
-  let demoIndex = 0;
+  const names = { estrela: "Estrela", rena: "Rena", arvore: "Árvore", presente: "Presente" };
   let drag = null;
   let ignoreClick = false;
 
@@ -297,77 +317,29 @@ if (assemble) {
   const slotOf = (piece) => assemble.querySelector(`[data-slot="${piece.dataset.piece}"]`);
 
   const syncStatus = () => {
-    const done = pieces.every((piece) => piece.classList.contains("is-placed"));
+    const placed = pieces.filter((piece) => piece.classList.contains("is-placed"));
+    const done = placed.length === pieces.length;
     assemble.classList.toggle("is-complete", done);
-    if (userOn && status) status.textContent = done ? "História montada." : "";
-  };
-
-  const clearMotion = (piece) => {
-    piece.style.transition = "";
-    piece.style.transform = "";
-    piece.classList.remove("is-flying");
+    if (!status) return;
+    status.textContent = done
+      ? "Página pronta para colorir."
+      : placed.map((piece) => `${names[piece.dataset.piece]} na página.`).join(" ");
   };
 
   const place = (piece) => {
-    clearMotion(piece);
     piece.classList.add("is-placed");
     piece.setAttribute("aria-pressed", "true");
+    piece.setAttribute("aria-label", `${names[piece.dataset.piece]}, na página. Toque para tirar.`);
     slotOf(piece).appendChild(piece);
     syncStatus();
   };
 
   const unplace = (piece) => {
-    clearMotion(piece);
     piece.classList.remove("is-placed");
     piece.setAttribute("aria-pressed", "false");
+    piece.setAttribute("aria-label", names[piece.dataset.piece]);
     homeOf(piece).appendChild(piece);
     syncStatus();
-  };
-
-  const stopDemo = (keep) => {
-    if (userOn) return;
-    userOn = true;
-    window.clearTimeout(demoTimer);
-    assemble.classList.remove("is-demo");
-    pieces.forEach((piece) => {
-      if (piece === keep || piece.classList.contains("is-placed")) return;
-      clearMotion(piece);
-    });
-  };
-
-  const fly = (piece) => {
-    const from = piece.getBoundingClientRect();
-    const to = slotOf(piece).getBoundingClientRect();
-    const dx = to.left + to.width / 2 - (from.left + from.width / 2);
-    const dy = to.top + to.height / 2 - (from.top + from.height / 2);
-    const scale = Math.min(to.width / from.width, to.height / from.height);
-    piece.style.transition = ease;
-    piece.classList.add("is-flying");
-    piece.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${scale})`;
-  };
-
-  const demoStep = () => {
-    if (userOn || reducedMotion) return;
-    if (demoIndex < order.length) {
-      const piece = assemble.querySelector(`[data-piece="${order[demoIndex]}"]`);
-      if (piece) fly(piece);
-      demoIndex += 1;
-      demoTimer = window.setTimeout(demoStep, 820);
-      return;
-    }
-    demoTimer = window.setTimeout(() => {
-      if (userOn) return;
-      pieces.forEach((piece) => {
-        piece.style.transition = "transform .45s cubic-bezier(.22,1,.36,1)";
-        piece.style.transform = "translate3d(0,0,0)";
-      });
-      demoTimer = window.setTimeout(() => {
-        if (userOn) return;
-        pieces.forEach(clearMotion);
-        demoIndex = 0;
-        demoTimer = window.setTimeout(demoStep, 360);
-      }, 480);
-    }, 1100);
   };
 
   const slotNear = (x, y, name) => {
@@ -376,14 +348,13 @@ if (assemble) {
     const rect = slot.getBoundingClientRect();
     const cx = Math.max(rect.left, Math.min(x, rect.right));
     const cy = Math.max(rect.top, Math.min(y, rect.bottom));
-    return Math.hypot(x - cx, y - cy) < 56;
+    return Math.hypot(x - cx, y - cy) < 72;
   };
 
   pieces.forEach((piece) => {
     piece.addEventListener("pointerdown", (event) => {
       if (event.pointerType === "mouse" && event.button !== 0) return;
       const rect = piece.getBoundingClientRect();
-      stopDemo(piece);
       drag = {
         piece,
         id: event.pointerId,
@@ -444,27 +415,8 @@ if (assemble) {
         event.preventDefault();
         return;
       }
-      stopDemo();
       if (piece.classList.contains("is-placed")) unplace(piece);
       else place(piece);
     });
-  });
-
-  if (!reducedMotion) {
-    const demoObserver = new IntersectionObserver((entries) => {
-      if (userOn || !entries.some((entry) => entry.isIntersecting)) return;
-      demoObserver.disconnect();
-      assemble.classList.add("is-demo");
-      demoTimer = window.setTimeout(demoStep, 500);
-    }, { threshold: 0.45 });
-    demoObserver.observe(assemble);
-  }
-
-  window.addEventListener("resize", () => {
-    if (userOn) return;
-    window.clearTimeout(demoTimer);
-    pieces.forEach(clearMotion);
-    demoIndex = 0;
-    if (assemble.classList.contains("is-demo")) demoTimer = window.setTimeout(demoStep, 400);
   });
 }

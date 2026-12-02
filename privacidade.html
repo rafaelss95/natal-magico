@@ -42,17 +42,18 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
     </div>
   </header>
-  <main id="conteudo" class="legal">
-    <p class="eyebrow">Natal Mágico</p>
-    <h1>Privacidade</h1>
-    <p>Esta página está em preparação. No momento, este site não oferece cadastro para avisos e não solicita nem armazena nome ou endereço de e-mail.</p>
-    <h2>Dados técnicos</h2>
-    <p>O provedor de hospedagem poderá processar dados técnicos necessários para entregar e proteger o site, de acordo com suas próprias políticas. Não há formulário de cadastro ativo nesta página.</p>
-    <h2>Quando o cadastro estiver disponível</h2>
-    <p>Antes de abrir qualquer formulário, publicaremos informações claras sobre quais dados serão solicitados, para que serão usados, por quanto tempo serão mantidos e como pedir sua remoção.</p>
-    <p>Esta informação deverá ser revisada e atualizada pela equipe responsável antes da abertura do cadastro.</p>
+  <main id="conteudo" class="legal" data-stagger>
+    <svg class="legal-doodle reveal" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.1 14.1 8.4 20.8 9.2 15.6 13.4 17.4 20.2 12 16.5 6.8 20 8.6 13.2 3.2 9.3 9.7 8.2Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <p class="eyebrow reveal">Natal Mágico</p>
+    <h1 class="reveal">Privacidade</h1>
+    <p class="reveal">Esta página está em preparação. No momento, este site não oferece cadastro para avisos e não solicita nem armazena nome ou endereço de e-mail.</p>
+    <h2 class="reveal">Dados técnicos</h2>
+    <p class="reveal">O provedor de hospedagem poderá processar dados técnicos necessários para entregar e proteger o site, de acordo com suas próprias políticas. Não há formulário de cadastro ativo nesta página.</p>
+    <h2 class="reveal">Quando o cadastro estiver disponível</h2>
+    <p class="reveal">Antes de abrir qualquer formulário, publicaremos informações claras sobre quais dados serão solicitados, para que serão usados, por quanto tempo serão mantidos e como pedir sua remoção.</p>
+    <p class="reveal">Esta informação deverá ser revisada e atualizada pela equipe responsável antes da abertura do cadastro.</p>
   </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">Natal <b>Mágico</b></span></a><p>Histórias para imaginar, criar e guardar.</p><div class="footer-links"><a href="index.html#duvidas">Dúvidas</a><a href="termos.html">Termos de uso</a></div><small>© <span id="year"></span> Natal Mágico</small></footer>
+  <footer class="site-footer reveal"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">Natal <b>Mágico</b></span></a><p>Histórias para imaginar, criar e guardar.</p><div class="footer-links"><a href="index.html#duvidas">Dúvidas</a><a href="termos.html">Termos de uso</a></div><small>© <span id="year"></span> Natal Mágico</small></footer>
   <script>
     (function () {
       var label = document.documentElement.getAttribute("data-tema") === "escuro" ? "Modo claro" : "Modo escuro";

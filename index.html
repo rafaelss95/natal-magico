@@ -17,13 +17,13 @@
       if (meta) meta.setAttribute("content", theme === "escuro" ? "#0c1c16" : "#14392b");
     })();
   </script>
-  <meta name="description" content="Natal Mágico: livro digital de colorir em PDF A4 com 24 aventuras em uma floresta de Natal. Em breve.">
+  <meta name="description" content="Natal Mágico é um livro digital de colorir em PDF A4, para crianças de 5 a 7 anos. 24 aventuras, 6 extras, 35 páginas. As vendas ainda não começaram.">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Natal Mágico">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Natal Mágico">
-  <meta property="og:description" content="Uma aventura de Natal em cada página. Conheça o livro digital de colorir Natal Mágico.">
+  <meta property="og:description" content="Livro digital de colorir para crianças de 5 a 7 anos. 24 aventuras em PDF A4. As vendas ainda não começaram.">
   <!-- URL do túnel de teste. Ao publicar de verdade, troque pelo domínio final. -->
   <meta property="og:url" content="https://juice-lapel-muster.ngrok-free.dev/">
   <meta property="og:image" content="https://juice-lapel-muster.ngrok-free.dev/assets/natal-magico-social.png">
@@ -120,8 +120,8 @@
       <div class="hero-copy">
         <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg> Livro digital de colorir · PDF A4</p>
         <h1 class="reveal" style="--d:80ms">Uma aventura de <em>Natal</em> em cada página.</h1>
-        <p class="hero-description reveal" style="--d:160ms">Uma rena curiosa acompanha o trenó por uma floresta iluminada. Uma cena de Natal para crianças de 5 a 7 anos imaginarem e colorirem.</p>
-        <a class="button button-primary reveal" style="--d:240ms" href="#avise-me">Avise-me quando lançar <span aria-hidden="true">↗</span></a>
+        <p class="hero-description reveal" style="--d:160ms">Um livro digital em PDF, para imprimir em casa. Feito para crianças de 5 a 7 anos: 24 cenas para colorir, 6 desenhos extras e 35 páginas em A4.</p>
+        <a class="button button-primary reveal" style="--d:240ms" href="#avise-me">Ver como conseguir <span aria-hidden="true">↗</span></a>
         <div class="hero-proof reveal" style="--d:320ms"><span><b>24</b> aventuras</span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span><b>6</b> desenhos extras</span></div>
       </div>
 
@@ -134,9 +134,12 @@
       <div class="hero-bottomline"><span>Uma história brasileira</span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span>Um momento para criar junto</span></div>
     </section>
 
-    <section class="numbers" id="livro" aria-label="O que há no livro">
+    <section class="numbers" id="livro" aria-labelledby="livro-titulo">
       <div class="numbers-inner" data-stagger>
-        <p class="reveal">Uma aventura para cada vontade</p>
+        <div class="numbers-intro reveal">
+          <h2 id="livro-titulo">O livro</h2>
+          <p>o que vem no arquivo</p>
+        </div>
         <div class="reveal"><strong data-count="24">24</strong><span>aventuras independentes</span></div>
         <div class="reveal"><strong data-count="6">6</strong><span>desenhos extras</span></div>
         <div class="reveal"><strong data-count="35">35</strong><span>páginas em PDF A4</span></div>
@@ -148,7 +151,9 @@
       <div class="story-heading reveal" style="--d:80ms"><p class="eyebrow">Uma cena para imaginar</p><h2 class="ink"><span style="--i:0">Uma</span> <span style="--i:1">rena</span> <span style="--i:2">curiosa.</span><br><span style="--i:3">Uma</span> <span style="--i:4">floresta</span> <span style="--i:5">iluminada.</span></h2></div>
       <p class="story-copy reveal" style="--d:160ms">O trenó passa pelo céu enquanto as luzes da árvore brilham entre as folhas. Cada criança pode imaginar o que acontece depois.<br><span class="hand">e colorir do jeito dela.</span></p>
       <figure class="story-scene reveal" style="--d:200ms">
-        <img src="assets/cena-imaginar.svg" alt="Uma boneca de pano olha um trenó passar sob uma estrela, ao lado de uma árvore de Natal com presentes." width="360" height="300">
+        <div data-tilt>
+          <img src="assets/cena-imaginar.svg" alt="Uma boneca de pano olha um trenó passar sob uma estrela, ao lado de uma árvore de Natal com presentes." width="360" height="300">
+        </div>
       </figure>
     </section>
 
@@ -156,46 +161,51 @@
       <div class="reel-head">
         <div class="reveal">
           <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg> Monte do seu jeito</p>
-          <h2>Monte sua<br>própria história.</h2>
+          <h2>As aventuras</h2>
         </div>
       </div>
 
       <div class="assemble reveal" data-assemble style="--d:80ms">
         <div class="assemble-sheet" data-sheet>
-          <p class="sheet-kicker">sua história <span class="sheet-done">pronta</span></p>
-          <div class="slot" data-slot="estrela"><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-estrela"/></svg></div>
-          <div class="slot" data-slot="rena"><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-rena"/></svg></div>
-          <div class="slot" data-slot="arvore"><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-arvore"/></svg></div>
-          <div class="slot" data-slot="presente"><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-presente"/></svg></div>
+          <p class="sheet-kicker">sua página <span class="sheet-done">pronta para colorir</span></p>
+          <div class="slot" data-slot="estrela"><span class="slot-name">estrela</span><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-estrela"/></svg></div>
+          <div class="slot" data-slot="rena"><span class="slot-name">rena</span><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-rena"/></svg></div>
+          <div class="slot" data-slot="arvore"><span class="slot-name">árvore</span><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-arvore"/></svg></div>
+          <div class="slot" data-slot="presente"><span class="slot-name">presente</span><svg class="slot-ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#p-presente"/></svg></div>
         </div>
         <div class="assemble-side">
-          <div class="assemble-tray">
+          <h3 class="assemble-title">Monte sua própria história.</h3>
+          <p class="assemble-help">As peças começam fora da página. Toque ou arraste cada uma até o tracejado com o mesmo nome. Toque de novo para tirar.</p>
+          <div class="assemble-tray" aria-label="Peças fora da página">
             <div class="piece-home" data-home="estrela">
+              <span class="home-label">estrela na página</span>
               <button class="piece" type="button" data-piece="estrela" aria-pressed="false" aria-label="Estrela">
                 <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#p-estrela"/></svg>
                 <span>estrela</span>
               </button>
             </div>
             <div class="piece-home" data-home="rena">
+              <span class="home-label">rena na página</span>
               <button class="piece" type="button" data-piece="rena" aria-pressed="false" aria-label="Rena">
                 <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#p-rena"/></svg>
                 <span>rena</span>
               </button>
             </div>
             <div class="piece-home" data-home="arvore">
+              <span class="home-label">árvore na página</span>
               <button class="piece" type="button" data-piece="arvore" aria-pressed="false" aria-label="Árvore">
                 <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#p-arvore"/></svg>
                 <span>árvore</span>
               </button>
             </div>
             <div class="piece-home" data-home="presente">
+              <span class="home-label">presente na página</span>
               <button class="piece" type="button" data-piece="presente" aria-pressed="false" aria-label="Presente">
                 <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#p-presente"/></svg>
                 <span>presente</span>
               </button>
             </div>
           </div>
-          <p class="assemble-note"><span class="assemble-hint"><span class="assemble-arrow" aria-hidden="true">←</span> <span class="hand">para a página</span></span><span class="assemble-ready hand">pronta<br>para colorir</span></p>
         </div>
         <p class="sr-only" data-assemble-status aria-live="polite"></p>
       </div>
@@ -251,43 +261,44 @@
     <section class="kid section-wrap" id="para-quem">
       <div class="kid-art reveal reveal-left">
         <span class="tape" aria-hidden="true"></span>
-        <svg class="doll" viewBox="0 0 260 320" role="img" aria-labelledby="doll-title">
-          <title id="doll-title">Boneca de pano com laço, segurando um lápis de cor</title>
-          <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M52 292h156"/>
-            <path d="M100 246c-6 16-8 28-2 36 8 6 22 2 24-10 2-14-4-26-8-36"/>
-            <path d="M148 246c4 16 6 28 14 34 10 4 20-4 16-16-4-14-12-24-16-34"/>
-            <path d="M94 138c-10 26-20 64-16 108h104c4-44-6-82-16-108-6 12-26 18-36 18s-30-6-36-18z"/>
-            <path d="M130 156v74" stroke-dasharray="4 6"/>
-            <path d="M84 230h92"/>
-            <path d="M98 156c-16 8-34 24-40 42-4 12 6 18 14 12 10-8 20-22 26-38"/>
-            <path d="M66 198c-8 4-12 12-6 16 8 2 14-4 12-12"/>
-            <path d="M162 156c16 6 34 20 42 38 4 10-2 18-12 14-12-6-24-20-30-36"/>
-            <path d="M198 186c8 6 10 14 4 18"/>
-            <path d="M192 176l36-30"/>
-            <path d="M188 184l32-26"/>
-            <path d="M220 154l10-10 12 8-8 8z"/>
-            <path d="M114 128c2 10 30 10 32 0"/>
-            <circle cx="130" cy="86" r="44"/>
-            <path d="M130 46v80" stroke-dasharray="3 5"/>
-            <path d="M94 84c2-30 16-46 36-46s34 16 36 46"/>
-            <path d="M98 72c10-18 22-26 32-26s22 8 32 26"/>
-            <path d="M108 48c-16-8-34 2-28 14 8 4 18 0 28-6 10 6 20 10 28 6 6-12-12-22-28-14z"/>
-            <circle cx="130" cy="50" r="4"/>
-            <circle cx="114" cy="90" r="5.5"/>
-            <circle cx="146" cy="90" r="5.5"/>
-            <circle cx="114" cy="90" r="1.7" fill="#20362b" stroke="none"/>
-            <circle cx="146" cy="90" r="1.7" fill="#20362b" stroke="none"/>
-            <path d="M102 104c5 3 9 3 13 0"/>
-            <path d="M145 104c5 3 9 3 13 0"/>
-            <path d="M116 112c6 8 22 8 28 0"/>
-          </g>
-        </svg>
+        <div data-tilt>
+          <svg class="doll" viewBox="0 0 260 320" role="img" aria-labelledby="doll-title">
+            <title id="doll-title">Boneca de pano sorrindo, com laço no cabelo e um lápis de cor na mão</title>
+            <g fill="none" stroke="#20362b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M46 300h168"/>
+              <ellipse cx="104" cy="292" rx="16" ry="10"/>
+              <ellipse cx="150" cy="292" rx="16" ry="10"/>
+              <path d="M72 156c-10 30-16 74-6 128h128c10-54 4-98-6-128-10 16-36 24-58 24s-48-8-58-24z"/>
+              <path d="M96 258h68"/>
+              <path d="M108 168c8 12 36 12 44 0"/>
+              <path d="M84 176c-24 8-40 28-36 50"/>
+              <circle cx="46" cy="230" r="11"/>
+              <path d="M176 176c22 6 36 26 32 48"/>
+              <circle cx="210" cy="228" r="11"/>
+              <path d="M214 220h28"/>
+              <path d="M214 228h26"/>
+              <path d="M240 220l12 4-12 4"/>
+              <path d="M214 220v8"/>
+              <circle cx="130" cy="112" r="50"/>
+              <path d="M84 116c4-46 22-70 46-70s42 24 46 70"/>
+              <path d="M96 104c14-26 26-36 34-36s20 10 34 36"/>
+              <path d="M164 78c14-16 32-14 34 2-12 6-22 6-34-2z"/>
+              <path d="M170 86c16 8 30 6 32-6"/>
+              <circle cx="166" cy="84" r="4"/>
+              <path d="M106 112c7 8 18 8 24 0"/>
+              <path d="M150 112c7 8 18 8 24 0"/>
+              <path d="M112 136c10 12 26 12 36 0"/>
+              <path d="M96 126c5 2 10 2 12 0"/>
+              <path d="M152 126c5 2 10 2 12 0"/>
+            </g>
+          </svg>
+        </div>
         <span class="page-caption">boneca de pano · página para colorir</span>
       </div>
       <div class="kid-copy reveal" style="--d:120ms">
         <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg> Para crianças de 5 a 7 anos <span class="age-badge">5 a 7</span></p>
-        <h2>Feito para<br>mãos pequenas.</h2>
+        <h2>Para quem é</h2>
+        <p class="section-lead">Feito para mãos pequenas.</p>
         <p>Traços largos, cenas curtas e personagens fáceis de reconhecer. O tamanho certo para quem está aprendendo a firmar o lápis — e para quem já quer colorir sozinho.</p>
         <ul class="kid-list">
           <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Desenhos com contornos generosos</li>
@@ -299,30 +310,38 @@
     </section>
 
     <section class="benefits section-wrap" id="junto">
-      <div class="benefits-title reveal"><p class="eyebrow">Colorir também é estar junto</p><h2>Pequenos gestos.<br>Uma lembrança bonita.</h2></div>
+      <div class="benefits-title reveal">
+        <p class="eyebrow">Colorir também é estar junto</p>
+        <h2>Pequenos gestos.<br>Uma lembrança bonita.</h2>
+        <figure class="noel-art">
+          <div data-tilt>
+            <img src="assets/noel.svg" alt="Papai Noel, de gorro e barba, caminha ao lado de Mamãe Noel, de coque e laço, que segura um presente." width="360" height="250">
+          </div>
+        </figure>
+      </div>
       <div class="benefits-list" data-stagger>
-        <article class="benefit reveal"><span class="benefit-icon" aria-hidden="true">01</span><div><h3>Escolha sem pressa</h3><p>As 24 aventuras são independentes. Abram o livro em qualquer página e escolham juntos.</p></div></article>
+        <article class="benefit reveal reveal-left"><span class="benefit-icon" aria-hidden="true">01</span><div><h3>Escolha sem pressa</h3><p>As 24 aventuras são independentes. Abram o livro em qualquer página e escolham juntos.</p></div></article>
         <article class="benefit reveal"><span class="benefit-icon" aria-hidden="true">02</span><div><h3>Um intervalo longe das telas</h3><p>Imprima uma página e transforme lápis de cor e conversa em um momento compartilhado.</p></div></article>
-        <article class="benefit reveal"><span class="benefit-icon" aria-hidden="true">03</span><div><h3>Fácil de preparar</h3><p>Arquivo digital em A4. Imprima em casa somente as páginas que quiser usar.</p></div></article>
+        <article class="benefit reveal reveal-right"><span class="benefit-icon" aria-hidden="true">03</span><div><h3>Fácil de preparar</h3><p>Arquivo digital em A4. Imprima em casa somente as páginas que quiser usar.</p></div></article>
       </div>
     </section>
 
     <section class="how section-wrap" id="como-funciona">
-      <div class="how-heading reveal"><p class="eyebrow">Quando o livro estiver disponível</p><h2>Imprimir.<br>Escolher.<br>Colorir.</h2><p>Três passos simples para começar.</p></div>
+      <div class="how-heading reveal"><p class="eyebrow">Quando o livro estiver disponível</p><h2>Como funciona</h2><p class="section-lead">Imprimir. Escolher. Colorir.</p><p>Três passos simples para começar.</p></div>
       <ol class="steps" data-stagger>
-        <li class="reveal"><span>01</span><div><h3>Acesse o PDF</h3><p>Após a compra, o arquivo ficará disponível na área de membros da Kiwify.</p></div></li>
+        <li class="reveal reveal-right"><span>01</span><div><h3>Acesse o PDF</h3><p>Após a compra, o arquivo ficará disponível na área de membros da Kiwify.</p></div></li>
         <li class="reveal"><span>02</span><div><h3>Escolha uma aventura</h3><p>As histórias são independentes. Comece pela página que chamar a atenção.</p></div></li>
-        <li class="reveal"><span>03</span><div><h3>Imprima e aproveite</h3><p>Use papel A4, orientação retrato e escala de impressão em 100%.</p></div></li>
+        <li class="reveal reveal-right"><span>03</span><div><h3>Imprima e aproveite</h3><p>Use papel A4, orientação retrato e escala de impressão em 100%.</p></div></li>
       </ol>
     </section>
 
     <section class="inside section-wrap" id="recebe">
-      <div class="inside-copy reveal"><p class="eyebrow">O livro por dentro</p><h2>Um arquivo.<br>Muitas possibilidades.</h2><p>Natal Mágico é digital. Não há envio de livro físico nem obrigação de imprimir todas as páginas.</p></div>
-      <div class="inside-list reveal" style="--d:120ms"><p><b>24</b> aventuras independentes para colorir</p><p><b>6</b> desenhos extras</p><p><b>35</b> páginas em formato A4</p><p>Capa colorida, orientações, página de identificação e certificado</p><p>Calendário opcional para acompanhar a brincadeira</p></div>
+      <div class="inside-copy reveal reveal-left"><p class="eyebrow">O livro por dentro</p><h2>O que você recebe</h2><p>Um único PDF para imprimir em casa. Não há livro físico nem obrigação de imprimir todas as páginas.</p></div>
+      <div class="inside-list" data-stagger><p class="reveal"><b>24</b> aventuras independentes para colorir</p><p class="reveal"><b>6</b> desenhos extras</p><p class="reveal"><b>35</b> páginas em formato A4</p><p class="reveal">Capa colorida, orientações, página de identificação e certificado</p><p class="reveal">Calendário opcional para acompanhar a brincadeira</p></div>
     </section>
 
     <section class="faq section-wrap" id="duvidas">
-      <div class="faq-heading reveal"><p class="eyebrow">Antes de começar</p><h2>Dúvidas de família.</h2><p>As vendas ainda não começaram. Quando abrirem, as condições completas estarão disponíveis antes da compra.</p></div>
+      <div class="faq-heading reveal"><p class="eyebrow">Antes de começar</p><h2>Dúvidas</h2><p class="section-lead">Dúvidas de família.</p><p>As vendas ainda não começaram. Quando abrirem, as condições completas estarão disponíveis antes da compra.</p></div>
       <div class="faq-list reveal" style="--d:120ms">
         <details><summary>Vou receber um livro físico?<span>+</span></summary><p>Não. Natal Mágico é um livro digital em PDF para imprimir em casa.</p></details>
         <details><summary>Preciso imprimir todas as páginas?<span>+</span></summary><p>Não. Você escolhe quais páginas quer imprimir e pode guardar o restante para outra ocasião.</p></details>
@@ -343,8 +362,8 @@
       <svg class="launch-doodle launch-doodle--a" aria-hidden="true"><use href="#i-tree"/></svg>
       <svg class="launch-doodle launch-doodle--b" aria-hidden="true"><use href="#i-snow"/></svg>
       <div class="launch-inner section-wrap">
-        <div class="launch-copy reveal"><p class="eyebrow">Quando houver venda</p><h2>As vendas ainda<br>não começaram.</h2><p>Quando começarem, esta página mostra como conseguir o livro.</p></div>
-        <div class="launch-card reveal" style="--d:120ms"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><p>O caminho fica<br>nesta página.</p><span>Não há cadastro nem data marcada. Quando o livro estiver à venda, o jeito de recebê-lo aparece aqui.</span></div>
+        <div class="launch-copy reveal"><p class="eyebrow">Quando houver venda</p><h2>As vendas</h2><p>As vendas ainda não começaram. Quando começarem, esta página mostra como conseguir o livro.</p></div>
+        <div class="launch-card reveal" style="--d:120ms"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><p>O próximo passo<br>fica aqui.</p><span>Não há cadastro nem data marcada. O jeito de receber o arquivo aparece nesta página.</span></div>
       </div>
     </section>
   </main>
