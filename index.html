@@ -116,7 +116,7 @@
             <path d="M12 2.1 14.1 8.4 20.8 9.2 15.6 13.4 17.4 20.2 12 16.5 6.8 20 8.6 13.2 3.2 9.3 9.7 8.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
           </svg>
         </span>
-        <span class="theme-switch-label">Modo escuro</span>
+        <span class="theme-switch-label"><span class="theme-switch-label-text">Modo escuro</span></span>
       </button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
     </div>
@@ -389,7 +389,7 @@
       var label = document.documentElement.getAttribute("data-tema") === "escuro" ? "Modo claro" : "Modo escuro";
       document.querySelectorAll(".theme-switch").forEach(function (button) {
         button.setAttribute("aria-label", label);
-        var text = button.querySelector(".theme-switch-label");
+        var text = button.querySelector(".theme-switch-label-text");
         if (text) text.textContent = label;
       });
     })();

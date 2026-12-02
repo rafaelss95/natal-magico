@@ -192,7 +192,17 @@ img, svg { max-width: 100%; }
   height: 20px;
   color: var(--gold);
 }
-.theme-switch-label { white-space: nowrap; }
+.theme-switch-label {
+  display: inline-grid;
+  white-space: nowrap;
+  text-align: start;
+}
+.theme-switch-label::before {
+  content: "Modo escuro";
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.theme-switch-label-text { grid-area: 1 / 1; }
 html.theme-ready .theme-switch-track { transition: background-color .28s var(--ease); }
 html.theme-ready .theme-switch-star { transition: transform .28s var(--ease); }
 html[data-tema="escuro"] .theme-switch-track { background: rgba(232, 189, 98, .32); }
@@ -491,6 +501,7 @@ p { margin-top: 0; text-wrap: pretty; }
   .theme-switch-label {
     position: absolute;
     width: 1px;
+    min-width: 0;
     height: 1px;
     padding: 0;
     margin: -1px;

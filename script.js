@@ -24,7 +24,7 @@ const applyTheme = (theme) => {
   const label = themeActionLabel(theme);
   document.querySelectorAll(".theme-switch").forEach((button) => {
     button.setAttribute("aria-label", label);
-    const text = button.querySelector(".theme-switch-label");
+    const text = button.querySelector(".theme-switch-label-text");
     if (text) text.textContent = label;
   });
 };
